@@ -277,7 +277,7 @@ if(CONFIG_TESTING_DRIVER_TEST)
       drivertest_spidev_slave.c)
   endif()
 
-  if(CONFIG_DEV_GPIO)
+  if(CONFIG_DEV_GPIO AND CONFIG_TESTING_DRIVER_GPIO)
     nuttx_add_application(
       NAME
       cmocka_driver_gpio
